@@ -14,8 +14,13 @@ nav {
 .navigation-menu {
   margin-top: 24px;
 }
+
 .logo {
   display: inline-block;
   width: 68px;
   height: 64px;
+}
+
+input[type="checkbox"]:checked ~ nav {
+  display: block;
 }
